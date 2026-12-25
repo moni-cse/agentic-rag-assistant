@@ -1,0 +1,25 @@
+
+[
+  {
+    "document_id": "email_001",
+    "source": "gmail",
+    "title": "Chatbot Project Kickoff",
+    "content": "We are starting an AI chatbot project. The goal is to build a question-answering assistant using Retrieval Augmented Generation and Gemini.",
+    "metadata": {
+      "sender": "manager@example.com",
+      "project_id": "proj_001",
+      "email_type": "announcement"
+    }
+  },
+  {
+    "document_id": "email_002",
+    "source": "gmail",
+    "title": "Deadline Update",
+    "content": "The chatbot project deadline has changed to January 15, 2027. The team should prioritize document retrieval.",
+    "metadata": {
+      "sender": "manager@example.com",
+      "project_id": "proj_001",
+      "email_type": "deadline_update"
+    }
+  }
+]

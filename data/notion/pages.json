@@ -1,0 +1,13 @@
+
+[
+  {
+    "document_id": "notion_001",
+    "source": "notion",
+    "title": "Chatbot Project Goals",
+    "content": "Project goals: Build a RAG-based chatbot, integrate Gemini, implement document retrieval, and add conversational memory.",
+    "metadata": {
+      "project_id": "proj_001",
+      "page_type": "project_plan"
+    }
+  }
+]

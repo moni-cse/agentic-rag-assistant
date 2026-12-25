@@ -2,7 +2,7 @@ import pytest
 
 from datetime import datetime,timezone
 
-from src.agentic_rag.models.evidence import Evidence
+from agentic_rag.models.evidence import Evidence
 
 def test_create_evidence():
     evidence = Evidence(

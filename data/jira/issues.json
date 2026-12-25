@@ -1,0 +1,27 @@
+
+[
+  {
+    "document_id": "jira_001",
+    "source": "jira",
+    "title": "Implement Document Retrieval",
+    "content": "Develop a retrieval component that searches project documents and returns relevant information.",
+    "metadata": {
+      "project_id": "proj_001",
+      "issue_key": "AI-101",
+      "status": "in_progress",
+      "priority": "high"
+    }
+  },
+  {
+    "document_id": "jira_002",
+    "source": "jira",
+    "title": "Implement Conversational Memory",
+    "content": "Develop a memory component that maintains useful context across conversations.",
+    "metadata": {
+      "project_id": "proj_001",
+      "issue_key": "AI-102",
+      "status": "todo",
+      "priority": "medium"
+    }
+  }
+]
